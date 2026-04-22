@@ -1,0 +1,26 @@
+[
+  {
+    "from": "Banjul",
+    "to": "Serekunda",
+    "vehicleType": "Taxi",
+    "price": 15
+  },
+  {
+    "from": "Brikama",
+    "to": "Banjul",
+    "vehicleType": "Bus",
+    "price": 25
+  },
+  {
+    "from": "Soma",
+    "to": "Farafenni",
+    "vehicleType": "Taxi",
+    "price": 50
+  },
+  {
+    "from": "Basse",
+    "to": "Banjul",
+    "vehicleType": "Bus",
+    "price": 120
+  }
+]
